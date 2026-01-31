@@ -1,0 +1,17 @@
+<launch>
+    <!-- Camera -->
+    <include file="$(find usb_cam)/launch/usb_cam-test.launch" />
+
+    <!-- Face detection -->
+    <include file="$(find opencv_apps)/launch/face_detection.launch">
+        <arg name="image" value="/usb_cam/image_raw"/>
+    </include>
+
+    <!-- Node: Idle Detector -->
+    <node name="idle_detector" pkg="my_smart_robot" type="idle_detector.py" output="screen" />
+
+    <!-- Node: Main Controller -->
+    <node name="main_controller" pkg="my_smart_robot" type="main_controller.py" output="screen" />
+
+</launch>
+

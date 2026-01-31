@@ -1,0 +1,2 @@
+my_smart_robot
+-DCATKIN_DEVEL_PREFIX=/home/mustar/waste_sorting_robot/devel -DCMAKE_INSTALL_PREFIX=/home/mustar/waste_sorting_robot/install -G Unix Makefiles
